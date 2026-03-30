@@ -14,8 +14,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Next.js Starter Kit',
-  description: 'A Next.js starter template'
+  title: {
+    template: '%s | Stopwatch App',
+    default: 'Stopwatch App',
+  },
+  description: 'A precise stopwatch application built with Next.js.',
 };
 
 const RootLayout = ({
