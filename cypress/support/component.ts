@@ -1,5 +1,5 @@
+/* eslint-disable @typescript-eslint/consistent-type-definitions */
 import { mount } from 'cypress/react';
-
 
 declare global {
   namespace Cypress {
