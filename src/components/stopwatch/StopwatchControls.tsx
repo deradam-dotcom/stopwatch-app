@@ -33,7 +33,7 @@ const StopwatchControls = ({
           data-testid="pause-button"
           className={cn(
             'rounded-full px-8 py-3 text-sm font-semibold tracking-wide text-white uppercase',
-            'bg-amber-500 hover:bg-amber-600',
+            'bg-accent-amber hover:bg-accent-amber-hover',
             'transition-colors duration-150',
             'shadow-md hover:shadow-lg',
           )}
@@ -46,7 +46,7 @@ const StopwatchControls = ({
           data-testid="start-button"
           className={cn(
             'rounded-full px-8 py-3 text-sm font-semibold tracking-wide text-white uppercase',
-            'bg-emerald-500 hover:bg-emerald-600',
+            'bg-accent-green hover:bg-accent-green-hover',
             'transition-colors duration-150',
             'shadow-md hover:shadow-lg',
           )}
@@ -79,7 +79,7 @@ const StopwatchControls = ({
           'transition-colors duration-150',
           'shadow-md hover:shadow-lg',
           isIdle
-            ? 'cursor-not-allowed bg-gray-200 text-gray-400'
+            ? 'cursor-not-allowed bg-bg-disabled text-text-disabled'
             : 'bg-accent-red text-white hover:bg-accent-red-hover',
         )}
       >
@@ -92,8 +92,8 @@ const StopwatchControls = ({
           data-testid="clear-laps-button"
           className={cn(
             'rounded-full px-8 py-3 text-sm font-semibold tracking-wide uppercase',
-            'border border-gray-300 bg-white text-text-secondary',
-            'hover:bg-gray-50',
+            'border border-border-light bg-bg-primary text-text-secondary',
+            'hover:bg-bg-muted',
             'transition-colors duration-150',
             'shadow-sm hover:shadow-md',
           )}

@@ -54,14 +54,12 @@ export const useStopwatch = () => {
   const lap = () => {
     if (status !== 'running') return;
 
-    const lastLapTime = laps.length > 0 ? laps[0].time : 0;
     lapCounter.current += 1;
 
     setLaps((prev) => [
       {
         id: lapCounter.current,
         time: elapsedTime,
-        delta: elapsedTime - lastLapTime,
       },
       ...prev,
     ]);

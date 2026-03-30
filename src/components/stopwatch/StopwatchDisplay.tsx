@@ -10,7 +10,7 @@ const StopwatchDisplay = ({ elapsedTime }: StopwatchDisplayProps) => {
   const { minutes, seconds, milliseconds } = formatTime(elapsedTime);
 
   return (
-    <div className="flex items-baseline justify-center font-mono" data-testid="stopwatch-display">
+    <div className="flex items-baseline justify-center font-mono tabular-nums" data-testid="stopwatch-display">
       <span className="text-7xl font-bold tracking-tight text-text-primary sm:text-8xl">
         {minutes}
       </span>
