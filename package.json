@@ -12,6 +12,8 @@
     "format:check": "prettier --check .",
     "test": "jest",
     "test:watch": "jest --watch",
+    "cy:open": "cypress open",
+    "cy:component": "cypress run --component",
     "prepare": "husky"
   },
   "dependencies": {
@@ -35,6 +37,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "^1.0.0",
+    "cypress": "^15.13.0",
     "eslint": "^9",
     "eslint-config-next": "16.0.8",
     "eslint-plugin-react-compiler": "^19.1.0-rc.2",
