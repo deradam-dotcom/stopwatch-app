@@ -1,34 +1,17 @@
 @import 'tailwindcss';
 
 :root {
-  /* Primary colors */
   --color-primary: #2563eb;
   --color-primary-hover: #1d4ed8;
 
-  /* Text colors */
   --color-text-primary: #000000;
   --color-text-secondary: #4b5563;
   --color-text-muted: #6b7280;
-  --color-text-light: #9ca3af;
 
-  /* Background colors */
-  --color-bg-primary: #ffffff;
-  --color-bg-secondary: #f9fafb;
-  --color-bg-card: #ffffff;
-
-  /* Accent colors */
   --color-accent-red: #ef4444;
   --color-accent-red-hover: #dc2626;
-  --color-accent-red-light: #f87171;
-  --color-accent-yellow: #facc15;
 
-  /* Border colors */
   --color-border: #e5e7eb;
-  --color-border-light: #f3f4f6;
-
-  /* Utility colors */
-  --color-error: #dc2626;
-  --color-error-bg: #fef2f2;
 }
 
 @theme {
@@ -41,24 +24,9 @@
   --color-text-primary: var(--color-text-primary);
   --color-text-secondary: var(--color-text-secondary);
   --color-text-muted: var(--color-text-muted);
-  --color-text-light: var(--color-text-light);
-
-  --color-bg-primary: var(--color-bg-primary);
-  --color-bg-secondary: var(--color-bg-secondary);
-  --color-bg-card: var(--color-bg-card);
 
   --color-accent-red: var(--color-accent-red);
   --color-accent-red-hover: var(--color-accent-red-hover);
-  --color-accent-red-light: var(--color-accent-red-light);
-  --color-accent-yellow: var(--color-accent-yellow);
 
   --color-border: var(--color-border);
-  --color-border-light: var(--color-border-light);
-
-  --color-error: var(--color-error);
-  --color-error-bg: var(--color-error-bg);
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
 }

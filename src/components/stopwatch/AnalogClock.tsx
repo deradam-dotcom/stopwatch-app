@@ -78,6 +78,8 @@ const AnalogClock = ({ elapsedTime }: AnalogClockProps) => {
         height={CLOCK_SIZE}
         viewBox={`0 0 ${CLOCK_SIZE} ${CLOCK_SIZE}`}
         className="drop-shadow-md"
+        role="img"
+        aria-label="Analog clock displaying elapsed stopwatch time"
       >
         <circle cx={CENTER} cy={CENTER} r={FACE_RADIUS + 4} fill="#f9fafb" stroke="#e5e7eb" strokeWidth={2} />
         <circle cx={CENTER} cy={CENTER} r={FACE_RADIUS} fill="white" stroke="#d1d5db" strokeWidth={1} />

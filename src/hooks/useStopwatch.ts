@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 import type { Lap, StopwatchStatus } from '@/types/stopwatch';
 
@@ -17,6 +17,10 @@ export const useStopwatch = () => {
       intervalRef.current = null;
     }
   };
+
+  useEffect(() => {
+    return () => clearTimer();
+  }, []);
 
   const start = () => {
     if (status === 'running') return;

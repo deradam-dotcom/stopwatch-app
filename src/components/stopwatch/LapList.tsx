@@ -47,9 +47,9 @@ const LapList = ({ laps }: LapListProps) => {
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b border-border text-xs uppercase tracking-wider text-text-muted">
-              <th className="pb-2 pr-4 font-medium">Lap</th>
-              <th className="pb-2 pr-4 font-medium">Split</th>
-              <th className="pb-2 font-medium">Total</th>
+              <th scope="col" className="pb-2 pr-4 font-medium">Lap</th>
+              <th scope="col" className="pb-2 pr-4 font-medium">Split</th>
+              <th scope="col" className="pb-2 font-medium">Total</th>
             </tr>
           </thead>
           <tbody>
