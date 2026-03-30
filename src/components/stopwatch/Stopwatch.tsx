@@ -1,7 +1,6 @@
 'use client';
 
 import { useStopwatch } from '@/hooks/useStopwatch';
-
 import AnalogClock from './AnalogClock';
 import LapList from './LapList';
 import StopwatchControls from './StopwatchControls';
@@ -13,9 +12,7 @@ const Stopwatch = () => {
   return (
     <div className="flex flex-col items-center gap-8">
       <AnalogClock elapsedTime={elapsedTime} />
-
       <StopwatchDisplay elapsedTime={elapsedTime} />
-
       <StopwatchControls
         status={status}
         hasLaps={laps.length > 0}
@@ -25,7 +22,6 @@ const Stopwatch = () => {
         onLap={lap}
         onClearLaps={clearLaps}
       />
-
       <LapList laps={laps} />
     </div>
   );

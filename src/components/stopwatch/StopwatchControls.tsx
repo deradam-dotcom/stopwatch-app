@@ -20,7 +20,7 @@ const StopwatchControls = ({
   onPause,
   onReset,
   onLap,
-  onClearLaps,
+  onClearLaps
 }: StopwatchControlsProps) => {
   const isIdle = status === 'idle';
   const isRunning = status === 'running';
@@ -35,7 +35,7 @@ const StopwatchControls = ({
             'rounded-full px-8 py-3 text-sm font-semibold tracking-wide text-white uppercase',
             'bg-accent-amber hover:bg-accent-amber-hover',
             'transition-colors duration-150',
-            'shadow-md hover:shadow-lg',
+            'shadow-md hover:shadow-lg'
           )}
         >
           Pause
@@ -48,13 +48,12 @@ const StopwatchControls = ({
             'rounded-full px-8 py-3 text-sm font-semibold tracking-wide text-white uppercase',
             'bg-accent-green hover:bg-accent-green-hover',
             'transition-colors duration-150',
-            'shadow-md hover:shadow-lg',
+            'shadow-md hover:shadow-lg'
           )}
         >
           {isIdle ? 'Start' : 'Resume'}
         </button>
       )}
-
       {isRunning && (
         <button
           onClick={onLap}
@@ -63,13 +62,12 @@ const StopwatchControls = ({
             'rounded-full px-8 py-3 text-sm font-semibold tracking-wide text-white uppercase',
             'bg-primary hover:bg-primary-hover',
             'transition-colors duration-150',
-            'shadow-md hover:shadow-lg',
+            'shadow-md hover:shadow-lg'
           )}
         >
           Lap
         </button>
       )}
-
       <button
         onClick={onReset}
         disabled={isIdle}
@@ -80,12 +78,11 @@ const StopwatchControls = ({
           'shadow-md hover:shadow-lg',
           isIdle
             ? 'cursor-not-allowed bg-bg-disabled text-text-disabled'
-            : 'bg-accent-red text-white hover:bg-accent-red-hover',
+            : 'bg-accent-red text-white hover:bg-accent-red-hover'
         )}
       >
         Reset
       </button>
-
       {hasLaps && !isRunning && (
         <button
           onClick={onClearLaps}
@@ -95,7 +92,7 @@ const StopwatchControls = ({
             'border border-border-light bg-bg-primary text-text-secondary',
             'hover:bg-bg-muted',
             'transition-colors duration-150',
-            'shadow-sm hover:shadow-md',
+            'shadow-sm hover:shadow-md'
           )}
         >
           Clear Laps

@@ -13,7 +13,7 @@ const Hand = ({
   angle,
   length,
   width,
-  color,
+  color
 }: {
   angle: number;
   length: number;
@@ -55,7 +55,7 @@ const TickMarks = () => {
         y2={round(CENTER + outerR * Math.sin(rad))}
         stroke={isMajor ? '#374151' : '#d1d5db'}
         strokeWidth={isMajor ? 2 : 1}
-      />,
+      />
     );
   }
 
@@ -81,15 +81,26 @@ const AnalogClock = ({ elapsedTime }: AnalogClockProps) => {
         role="img"
         aria-label="Analog clock displaying elapsed stopwatch time"
       >
-        <circle cx={CENTER} cy={CENTER} r={FACE_RADIUS + 4} fill="#f9fafb" stroke="#e5e7eb" strokeWidth={2} />
-        <circle cx={CENTER} cy={CENTER} r={FACE_RADIUS} fill="white" stroke="#d1d5db" strokeWidth={1} />
-
+        <circle
+          cx={CENTER}
+          cy={CENTER}
+          r={FACE_RADIUS + 4}
+          fill="#f9fafb"
+          stroke="#e5e7eb"
+          strokeWidth={2}
+        />
+        <circle
+          cx={CENTER}
+          cy={CENTER}
+          r={FACE_RADIUS}
+          fill="white"
+          stroke="#d1d5db"
+          strokeWidth={1}
+        />
         <TickMarks />
-
         <Hand angle={hourAngle} length={45} width={4} color="#1f2937" />
         <Hand angle={minuteAngle} length={60} width={3} color="#374151" />
         <Hand angle={secondAngle} length={72} width={1.5} color="#ef4444" />
-
         <circle cx={CENTER} cy={CENTER} r={4} fill="#ef4444" />
         <circle cx={CENTER} cy={CENTER} r={2} fill="white" />
       </svg>
