@@ -22,7 +22,7 @@ const nextConfig: NextConfig = {
     scrollRestoration: true,
     turbopackFileSystemCacheForDev: true,
     webpackBuildWorker: true,
-    optimizePackageImports: ['lucide-react', '@radix-ui/react-slot']
+    optimizePackageImports: ['lucide-react']
   }
 };
 

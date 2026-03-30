@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-
 import type { Lap, StopwatchStatus } from '@/types/stopwatch';
 
 export const useStopwatch = () => {
@@ -59,9 +58,9 @@ export const useStopwatch = () => {
     setLaps((prev) => [
       {
         id: lapCounter.current,
-        time: elapsedTime,
+        time: elapsedTime
       },
-      ...prev,
+      ...prev
     ]);
   };
 
@@ -78,6 +77,6 @@ export const useStopwatch = () => {
     pause,
     reset,
     lap,
-    clearLaps,
+    clearLaps
   };
 };
