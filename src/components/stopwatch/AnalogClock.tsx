@@ -7,6 +7,7 @@ type AnalogClockProps = {
 const CLOCK_SIZE = 200;
 const CENTER = CLOCK_SIZE / 2;
 const FACE_RADIUS = 88;
+const round = (n: number) => Math.round(n * 100) / 100;
 
 const Hand = ({
   angle,
@@ -20,8 +21,8 @@ const Hand = ({
   color: string;
 }) => {
   const rad = ((angle - 90) * Math.PI) / 180;
-  const x = CENTER + length * Math.cos(rad);
-  const y = CENTER + length * Math.sin(rad);
+  const x = round(CENTER + length * Math.cos(rad));
+  const y = round(CENTER + length * Math.sin(rad));
 
   return (
     <line
@@ -48,10 +49,10 @@ const TickMarks = () => {
     ticks.push(
       <line
         key={i}
-        x1={CENTER + innerR * Math.cos(rad)}
-        y1={CENTER + innerR * Math.sin(rad)}
-        x2={CENTER + outerR * Math.cos(rad)}
-        y2={CENTER + outerR * Math.sin(rad)}
+        x1={round(CENTER + innerR * Math.cos(rad))}
+        y1={round(CENTER + innerR * Math.sin(rad))}
+        x2={round(CENTER + outerR * Math.cos(rad))}
+        y2={round(CENTER + outerR * Math.sin(rad))}
         stroke={isMajor ? '#374151' : '#d1d5db'}
         strokeWidth={isMajor ? 2 : 1}
       />,
