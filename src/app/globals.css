@@ -50,3 +50,37 @@
   --color-border: var(--color-border);
   --color-border-light: var(--color-border-light);
 }
+
+/*------SCROLLBAR------*/
+::-webkit-scrollbar {
+  width: 0.5rem;
+  height: 0.5rem;
+}
+
+::-webkit-scrollbar-track {
+  box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+  border-radius: 0.75rem;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: linear-gradient(315deg, #2386fc 20%, #1c6ed6 68%, #1556b0 100%);
+  border-radius: 0.75rem;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to top, #2386fc, #1c6ed6, #1556b0, #0e3e8a, #072664);
+  border-radius: 0.75rem;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-corner {
+  border-radius: 50%;
+}
+
+.disable-scrollbar::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}

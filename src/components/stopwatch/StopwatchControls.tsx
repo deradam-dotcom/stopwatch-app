@@ -32,7 +32,7 @@ const StopwatchControls = ({
           onClick={onPause}
           data-testid="pause-button"
           className={cn(
-            'rounded-full px-8 py-3 text-sm font-semibold tracking-wide text-white uppercase',
+            'rounded-full border border-transparent px-8 py-3 text-sm font-semibold tracking-wide text-white uppercase',
             'bg-accent-amber hover:bg-accent-amber-hover',
             'transition-colors duration-150',
             'shadow-md hover:shadow-lg'
@@ -45,7 +45,7 @@ const StopwatchControls = ({
           onClick={onStart}
           data-testid="start-button"
           className={cn(
-            'rounded-full px-8 py-3 text-sm font-semibold tracking-wide text-white uppercase',
+            'rounded-full border border-transparent px-8 py-3 text-sm font-semibold tracking-wide text-white uppercase',
             'bg-accent-green hover:bg-accent-green-hover',
             'transition-colors duration-150',
             'shadow-md hover:shadow-lg'
@@ -59,7 +59,7 @@ const StopwatchControls = ({
           onClick={onLap}
           data-testid="lap-button"
           className={cn(
-            'rounded-full px-8 py-3 text-sm font-semibold tracking-wide text-white uppercase',
+            'rounded-full border border-transparent px-8 py-3 text-sm font-semibold tracking-wide text-white uppercase',
             'bg-primary hover:bg-primary-hover',
             'transition-colors duration-150',
             'shadow-md hover:shadow-lg'
@@ -73,7 +73,7 @@ const StopwatchControls = ({
         disabled={isIdle}
         data-testid="reset-button"
         className={cn(
-          'rounded-full px-8 py-3 text-sm font-semibold tracking-wide uppercase',
+          'rounded-full border border-transparent px-8 py-3 text-sm font-semibold tracking-wide uppercase',
           'transition-colors duration-150',
           'shadow-md hover:shadow-lg',
           isIdle

@@ -10,7 +10,7 @@ const Stopwatch = () => {
   const { elapsedTime, status, laps, start, pause, reset, lap, clearLaps } = useStopwatch();
 
   return (
-    <div className="flex flex-col items-center gap-8">
+    <div className="flex w-full max-w-md flex-col items-center gap-8">
       <AnalogClock elapsedTime={elapsedTime} />
       <StopwatchDisplay elapsedTime={elapsedTime} />
       <StopwatchControls
